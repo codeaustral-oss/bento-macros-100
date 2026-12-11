@@ -1,0 +1,101 @@
+number,slug,title,collection,cuisine,calories,protein_g,carbs_g,fat_g,fiber_g,prep_min,cook_min,freshness_days,reheat_mode
+1,sesame-ginger-glazed-salmon-edamame-rice,"Sesame Ginger Glazed Salmon & Edamame Rice","15-Minute Desk Lunches",Japanese-Inspired,490,33,48,18,6,6,9,3,reheat_left_center
+2,lemon-dill-smoked-trout-herbed-potato-salad,"Lemon Dill Smoked Trout & Herbed Potato Salad","15-Minute Desk Lunches",Nordic-Inspired,380,28,30,16,5,8,7,3,eat_cold
+3,crispy-chickpea-zaatar-chicken-pita-box,"Crispy Chickpea & Za'atar Chicken Pita Box","15-Minute Desk Lunches",Mediterranean,455,41,38,15,8,6,9,3,reheat_left_center
+4,soy-chili-soft-boiled-eggs-scallion-soba,"Soy-Chili Soft-Boiled Eggs & Scallion Soba","15-Minute Desk Lunches",Japanese-Inspired,425,22,50,15,6,6,9,3,eat_cold
+5,tuscan-white-bean-rosemary-tuna-olive-box,"Tuscan White Bean, Rosemary Tuna & Olive Box","15-Minute Desk Lunches",Italian,405,36,26,17,7,7,5,3,eat_cold
+6,gochujang-turkey-lettuce-wrap-rice-bowl,"Gochujang Turkey Lettuce-Wrap Rice Bowl","15-Minute Desk Lunches",Korean-Inspired,435,31,48,13,4,6,9,4,reheat_left_center
+7,pesto-mozzarella-tortellini-blistered-tomato-box,"Pesto Mozzarella Tortellini & Blistered Tomato Box","15-Minute Desk Lunches",Italian,470,22,45,22,4,5,8,3,reheat_left_center
+8,honey-mustard-rotisserie-chicken-quinoa-crunch,"Honey Mustard Rotisserie Chicken & Quinoa Crunch","15-Minute Desk Lunches",Modern American,440,36,42,14,6,8,5,3,reheat_left_center
+9,miso-butter-shrimp-snow-pea-jasmine-box,"Miso Butter Shrimp & Snow Pea Jasmine Box","15-Minute Desk Lunches",Japanese-Inspired,415,28,46,13,4,7,7,2,reheat_left_center
+10,avocado-lime-black-bean-queso-fresco-box,"Avocado Lime Black Bean & Queso Fresco Box","15-Minute Desk Lunches",Mexican-Inspired,420,18,50,16,12,8,6,3,reheat_left_center
+11,charred-chicken-shawarma-garlic-yogurt-farro,"Charred Chicken Shawarma & Garlic Yogurt Farro","High-Protein Power Boxes",Middle Eastern,540,53,46,16,8,15,20,4,reheat_left_center
+12,chimichurri-flank-steak-sweet-potato-rounds,"Chimichurri Flank Steak & Sweet Potato Rounds","High-Protein Power Boxes",Argentinian,540,45,36,24,8,15,20,4,reheat_left_center
+13,teriyaki-double-chicken-sesame-broccoli-rice,"Teriyaki Double-Chicken & Sesame Broccoli Rice","High-Protein Power Boxes",Japanese,595,58,53,17,7,12,16,4,reheat_left_center
+14,cajun-blackened-shrimp-dirty-brown-rice,"Cajun Blackened Shrimp & Dirty Brown Rice","High-Protein Power Boxes",Cajun / Creole,505,52,40,15,7,15,18,3,reheat_left_center
+15,greek-lemon-oregano-turkey-kofta-pearl-couscous,"Greek Lemon-Oregano Turkey Kofta & Pearl Couscous","High-Protein Power Boxes",Greek,600,51,43,25,6,15,15,4,reheat_left_center
+16,maple-dijon-roasted-salmon-lentil-pilaf,"Maple-Dijon Roasted Salmon & Lentil Pilaf","High-Protein Power Boxes",New American,605,50,47,24,16,10,18,3,reheat_left_center
+17,spicy-sriracha-ground-beef-bok-choy-jasmine-box,"Spicy Sriracha Ground Beef & Bok Choy Jasmine Box","High-Protein Power Boxes",Asian Fusion,575,50,44,22,4,10,14,4,reheat_left_center
+18,herb-crusted-pork-tenderloin-cannellini-mash,"Herb-Crusted Pork Tenderloin & Cannellini Mash","High-Protein Power Boxes",Mediterranean,510,52,31,20,11,12,20,4,reheat_left_center
+19,tandoori-chicken-tikka-mint-cucumber-basmati,"Tandoori Chicken Tikka & Mint Cucumber Basmati","High-Protein Power Boxes",Indian,515,54,43,14,5,15,16,4,reheat_left_center
+20,crispy-tempeh-edamame-peanut-quinoa-power-box,"Crispy Tempeh, Edamame & Peanut Quinoa Power Box","High-Protein Power Boxes",Plant-Forward Asian,750,52,55,36,18,12,16,4,reheat_left_center
+21,japanese-golden-curry-chicken-katsu-steamed-rice,"Japanese Golden Curry Chicken Katsu & Steamed Rice","Warm & Cozy Reheatables",Japanese,545,36,64,16,5,15,25,3,reheat_left_center
+22,braised-beef-birria-cilantro-lime-rice-radish,"Braised Beef Birria, Cilantro Lime Rice & Pickled Radish","Warm & Cozy Reheatables",Mexican,480,34,48,17,7,20,35,4,reheat_left_center
+23,tuscan-garlic-chicken-thighs-creamy-polenta,"Tuscan Garlic Chicken Thighs & Creamy Polenta","Warm & Cozy Reheatables",Italian,480,34,36,22,5,15,25,4,reheat_left_center
+24,thai-red-curry-prawns-charred-baby-corn-rice,"Thai Red Curry Prawns & Charred Baby Corn Rice","Warm & Cozy Reheatables",Thai,440,29,50,14,5,15,15,3,reheat_left_center
+25,spanish-paprika-chicken-saffron-rice-blistered-peppers,"Spanish Paprika Chicken, Saffron Rice & Blistered Peppers","Warm & Cozy Reheatables",Spanish,475,37,44,17,5,15,25,4,reheat_left_center
+26,moroccan-spiced-lamb-meatballs-apricot-couscous,"Moroccan Spiced Lamb Meatballs & Apricot Couscous","Warm & Cozy Reheatables",Moroccan,495,29,52,19,6,20,25,4,reheat_left_center
+27,korean-sweet-soy-pork-belly-garlic-spinach-rice,"Korean Sweet-Soy Pork Belly & Garlic Spinach Rice","Warm & Cozy Reheatables",Korean,510,26,48,24,4,15,25,4,reheat_left_center
+28,roasted-butternut-sage-sausage-wild-rice-box,"Roasted Butternut, Sage Sausage & Wild Rice Box","Warm & Cozy Reheatables",American Autumn,490,28,52,19,7,15,25,4,reheat_left_center
+29,creamy-sun-dried-tomato-chicken-orzo-box,"Creamy Sun-Dried Tomato Chicken & Orzo Box","Warm & Cozy Reheatables",Italian-American,490,40,44,17,4,15,20,4,reheat_left_center
+30,jamaican-jerk-chicken-coconut-rice-mango-slaw,"Jamaican Jerk Chicken, Coconut Rice & Mango Slaw","Warm & Cozy Reheatables",Jamaican,490,33,54,16,6,20,25,4,reheat_left_center
+31,vietnamese-lemongrass-chicken-vermicelli-crunch,"Vietnamese Lemongrass Chicken Vermicelli Crunch","Cold & Crisp (No Microwave)",Vietnamese,480,33,48,17,4,20,15,4,eat_cold
+32,classic-nicoise-seared-tuna-green-beans-jammy-egg,"Classic Niçoise Seared Tuna, Green Beans & Jammy Egg","Cold & Crisp (No Microwave)",French,425,39,24,19,5,15,12,3,eat_cold
+33,cold-sesame-peanut-soba-noodles-shredded-chicken,"Cold Sesame Peanut Soba Noodles & Shredded Chicken","Cold & Crisp (No Microwave)",Japanese-Fusion,495,38,45,18,6,15,12,4,eat_cold
+34,mediterranean-mezze-chicken-hummus-pita-wedges,"Mediterranean Mezze Chicken, Hummus & Warm Pita Wedges","Cold & Crisp (No Microwave)",Mediterranean,475,38,38,19,7,15,12,4,eat_cold
+35,california-cobb-turkey-crispy-bacon-avocado-box,"California Cobb Turkey, Crispy Bacon & Avocado Box","Cold & Crisp (No Microwave)",American,460,37,12,29,6,15,12,3,eat_cold
+36,smoked-salmon-deconstructed-bagel-capers-dill-box,"Smoked Salmon Deconstructed Bagel & Capers Dill Box","Cold & Crisp (No Microwave)",New York Deli,415,27,36,18,4,12,4,3,eat_cold
+37,curried-chicken-salad-toasted-almonds-red-grapes,"Curried Chicken Salad, Toasted Almonds & Red Grapes","Cold & Crisp (No Microwave)",Modern American,420,36,26,19,4,15,12,4,eat_cold
+38,caprese-prosciutto-mozzarella-peach-basil-box,"Caprese Prosciutto, Mozzarella & Peach Basil Box","Cold & Crisp (No Microwave)",Italian,425,26,31,22,4,12,4,3,eat_cold
+39,peruvian-citrus-shrimp-choclo-corn-sweet-potato-box,"Peruvian Citrus Shrimp, Choclo Corn & Sweet Potato Box","Cold & Crisp (No Microwave)",Peruvian,420,30,41,15,7,15,15,3,eat_cold
+40,italian-antipasto-salami-artichoke-focaccia-box,"Italian Antipasto Salami, Marinated Artichoke & Focaccia Box","Cold & Crisp (No Microwave)",Italian,470,26,31,27,5,10,5,4,eat_cold
+41,tokyo-teriyaki-karaage-chicken-furikake-rice,"Tokyo Teriyaki Karaage Chicken & Furikake Rice","Global Street-Food Bentos",Japanese,565,33,65,19,5,20,15,4,reheat_left_center
+42,seoul-beef-bulgogi-kimchi-slaw-sesame-rice,"Seoul Beef Bulgogi, Kimchi Slaw & Sesame Rice","Global Street-Food Bentos",Korean,580,38,62,20,5,18,10,4,reheat_left_center
+43,oaxaca-chipotle-chicken-tinga-elote-corn-radish,"Oaxaca Chipotle Chicken Tinga, Elote Corn & Radish","Global Street-Food Bentos",Mexican,545,38,55,19,8,15,20,4,reheat_left_center
+44,athens-souvlaki-pork-lemon-potatoes-tzatziki-cucumber,"Athens Souvlaki Pork, Lemon Potatoes & Tzatziki Cucumber","Global Street-Food Bentos",Greek,575,45,58,18,5,20,25,4,reheat_left_center
+45,bento-045-bangkok-pad-kra-pao-basil-chicken-crispy-egg-rice,"Bangkok Pad Kra Pao Basil Chicken & Crispy Egg Rice","Global Street-Food Bentos",Thai,530,37,46,22,4,12,12,3,reheat_left_center
+46,buenos-aires-milanesa-strips-roasted-squash-tomato-salad,"Buenos Aires Milanesa Strips, Roasted Squash & Tomato Salad","Global Street-Food Bentos",Argentinian,560,39,53,21,6,18,18,4,reheat_left_center
+47,rome-cacio-e-pepe-chicken-charred-broccolini-fennel,"Rome Cacio e Pepe Chicken, Charred Broccolini & Citrus Fennel","Global Street-Food Bentos",Italian,540,47,47,18,8,15,16,4,reheat_left_center
+48,beirut-crispy-falafel-sumac-turnips-tabouleh-box,"Beirut Crispy Falafel, Sumac Turnips & Tabouleh Box","Global Street-Food Bentos",Lebanese,525,23,65,19,13,22,14,4,reheat_left_only
+49,lima-pollo-a-la-brasa-aji-verde-potatoes-pickled-onion,"Lima Pollo a la Brasa, Aji Verde Potatoes & Pickled Onion","Global Street-Food Bentos",Peruvian,585,42,55,22,6,20,25,4,reheat_left_center
+50,mumbai-spiced-paneer-tikka-jeera-rice-kachumber-salad,"Mumbai Spiced Paneer Tikka, Jeera Rice & Kachumber Salad","Global Street-Food Bentos",Indian,575,30,53,27,4,20,15,4,reheat_left_center
+51,roast-chicken-herb-couscous-next-day-market-box,"Roast Chicken & Herb Couscous Next-Day Market Box","Dinner-to-Bento Remixes",Mediterranean,485,36,42,19,5,12,8,3,reheat_left_center
+52,pulled-pork-carnitas-charred-pineapple-rice-remix,"Pulled Pork Carnitas, Charred Pineapple & Rice Remix","Dinner-to-Bento Remixes",Mexican,480,31,48,18,4,10,10,3,reheat_left_center
+53,grilled-steak-chimichurri-blistered-asparagus-box,"Grilled Steak Chimichurri & Blistered Asparagus Box","Dinner-to-Bento Remixes",Argentinian,470,35,31,23,5,12,7,3,reheat_left_center
+54,baked-salmon-flake-avocado-crispy-nori-rice-box,"Baked Salmon Flake, Avocado & Crispy Nori Rice Box","Dinner-to-Bento Remixes",Japanese-Inspired,505,32,45,22,7,10,5,2,eat_cold
+55,roasted-veggie-goat-cheese-farro-harvest-box,"Roasted Veggie & Goat Cheese Farro Harvest Box","Dinner-to-Bento Remixes",Modern American,475,18,56,20,9,12,10,4,reheat_left_center
+56,meatball-marinara-garlic-toast-caesar-crunch-box,"Meatball Marinara, Garlic Toast & Caesar Crunch Box","Dinner-to-Bento Remixes",Italian-American,485,33,32,25,4,10,10,3,reheat_left_center
+57,roast-turkey-cranberry-walnut-wild-rice-brussels-box,"Roast Turkey, Cranberry Walnut Wild Rice & Brussels Box","Dinner-to-Bento Remixes",American,475,36,42,18,7,12,10,3,reheat_left_center
+58,stir-fry-beef-ginger-rice-next-day-crunch-box,"Stir-Fry Beef & Ginger Rice Next-Day Crunch Box","Dinner-to-Bento Remixes",Asian-Inspired,485,33,46,19,5,10,8,3,reheat_left_center
+59,grilled-lemon-chicken-greek-orzo-feta-olives-box,"Grilled Lemon Chicken, Greek Orzo & Feta Olives Box","Dinner-to-Bento Remixes",Greek,475,37,41,18,5,12,8,3,reheat_left_center
+60,baked-tofu-sesame-noodles-crunchy-rainbow-slaw-box,"Baked Tofu, Sesame Noodles & Crunchy Rainbow Slaw Box","Dinner-to-Bento Remixes",Pan-Asian,470,24,49,20,7,12,8,4,eat_cold
+61,crispy-maple-miso-glazed-tofu-garlic-bok-choy-rice,"Crispy Maple-Miso Glazed Tofu & Garlic Bok Choy Rice","Plant-Forward & Bold Vegetarian",Japanese-Inspired,485,24,59,17,6,15,20,4,reheat_left_center
+62,pan-seared-halloumi-harissa-chickpeas-mint-cucumber,"Pan-Seared Halloumi, Harissa Chickpeas & Mint Cucumber","Plant-Forward & Bold Vegetarian",Mediterranean,565,31,47,28,10,10,20,4,reheat_left_center
+63,black-bean-roasted-sweet-potato-mole-rice-box,"Black Bean & Roasted Sweet Potato Mole Rice Box","Plant-Forward & Bold Vegetarian",Mexican-Inspired,540,21,76,17,13,15,25,4,reheat_left_center
+64,spicy-peanut-satay-tempeh-charred-green-beans-mango,"Spicy Peanut Satay Tempeh, Charred Green Beans & Mango","Plant-Forward & Bold Vegetarian",Southeast Asian-Inspired,540,28,60,21,9,15,18,4,reheat_left_center
+65,roasted-cauliflower-shawarma-mujadara-lentils-radish,"Roasted Cauliflower Shawarma, Mujadara Lentils & Radish","Plant-Forward & Bold Vegetarian",Middle Eastern,525,21,63,21,13,15,28,4,reheat_left_center
+66,basil-pesto-gnocchi-blistered-cherry-tomatoes-pine-nuts,"Basil Pesto Gnocchi, Blistered Cherry Tomatoes & Pine Nuts","Plant-Forward & Bold Vegetarian",Italian,545,16,66,24,5,10,15,3,reheat_left_center
+67,crispy-sesame-eggplant-ginger-quinoa-pickled-cucumber,"Crispy Sesame Eggplant, Ginger Quinoa & Pickled Cucumber","Plant-Forward & Bold Vegetarian",Chinese-Inspired,465,17,54,20,9,15,20,3,reheat_left_center
+68,smoky-lentil-bolognese-roasted-pepper-herb-polenta,"Smoky Lentil Bolognese, Roasted Pepper & Herb Polenta","Plant-Forward & Bold Vegetarian",Italian-Inspired,480,19,54,21,11,15,25,4,reheat_left_center
+69,coconut-lime-chickpea-curry-basmati-kachumber-crunch,"Coconut Lime Chickpea Curry, Basmati & Kachumber Crunch","Plant-Forward & Bold Vegetarian",Indian-Inspired,495,16,65,19,10,15,20,4,reheat_left_center
+70,charred-portobello-fajita-strips-cilantro-rice-corn,"Charred Portobello Fajita Strips, Cilantro Rice & Lime Corn","Plant-Forward & Bold Vegetarian",Tex-Mex,505,15,68,19,8,15,18,4,reheat_left_center
+71,garlic-herb-butter-steak-bites-cauliflower-mash-box,"Garlic Herb Butter Steak Bites & Cauliflower Mash Box","Low-Carb & Steady Energy",Steakhouse,480,39,16,29,5,15,20,3,reheat_left_center
+72,lemon-caper-baked-cod-sauteed-zucchini-olive-salad,"Lemon Caper Baked Cod, Sautéed Zucchini & Olive Salad","Low-Carb & Steady Energy",Mediterranean,390,35,11,23,4,12,15,3,reheat_left_center
+73,buffalo-grilled-chicken-roasted-cauliflower-ranch-slaw,"Buffalo Grilled Chicken, Roasted Cauliflower & Herb Slaw","Low-Carb & Steady Energy",American,440,44,12,24,5,15,18,4,reheat_left_center
+74,pesto-turkey-meatballs-garlic-zoodles-caprese-tomatoes,"Pesto Turkey Meatballs, Garlic Zoodles & Caprese Tomatoes","Low-Carb & Steady Energy",Italian-Inspired,555,44,16,35,4,15,16,4,reheat_left_center
+75,chili-lime-seared-salmon-avocado-slaw-charred-asparagus,"Chili-Lime Seared Salmon, Avocado Slaw & Charred Asparagus","Low-Carb & Steady Energy",Latin-Inspired,540,42,15,35,8,14,12,3,reheat_left_center
+76,greek-gyro-lamb-strips-roasted-eggplant-feta-cucumber,"Greek Gyro Lamb Strips, Roasted Eggplant & Feta Cucumber","Low-Carb & Steady Energy",Greek,555,44,14,36,5,15,20,3,reheat_left_center
+77,soy-ginger-chicken-thighs-stir-fried-cabbage-snap-peas,"Soy-Ginger Chicken Thighs, Stir-Fried Cabbage & Snap Peas","Low-Carb & Steady Energy",Asian-Inspired,465,42,18,25,5,15,15,4,reheat_left_center
+78,seared-ahi-tuna-edamame-seaweed-salad-daikon-radish,"Seared Ahi Tuna, Edamame-Seaweed Salad & Daikon Radish","Low-Carb & Steady Energy",Japanese-Inspired,430,55,17,16,6,18,4,2,eat_cold
+79,rosemary-garlic-pork-chops-charred-green-beans-walnut-pear,"Rosemary Garlic Pork Chops, Charred Green Beans & Walnut Pear","Low-Carb & Steady Energy",American,575,46,19,35,6,12,15,3,reheat_left_center
+80,chipotle-carne-asada-fajita-peppers-avocado-salsa,"Chipotle Carne Asada, Fajita Peppers & Avocado Tomato Salsa","Low-Carb & Steady Energy",Tex-Mex,485,42,18,27,7,15,12,3,reheat_left_center
+81,spinach-feta-egg-bites-roasted-potatoes-berry-mint,"Spinach Feta Egg Bites, Roasted Baby Potatoes & Berry Mint","Breakfast & Brunch Bentos",Mediterranean,515,33,43,24,6,12,25,4,reheat_left_center
+82,savory-turkey-sausage-cheddar-frittata-crisp-apple,"Savory Turkey Sausage, Cheddar Frittata & Crisp Apple Slices","Breakfast & Brunch Bentos",American,590,42,36,31,6,10,22,4,reheat_left_center
+83,matcha-chia-oat-squares-almond-drizzle-strawberries,"Matcha Chia Oat Squares, Almond Drizzle & Fresh Strawberries","Breakfast & Brunch Bentos",Japanese-Inspired,570,28,66,22,11,10,22,5,eat_cold
+84,smoked-salmon-soft-boiled-egg-rye-crisps-dill-cucumber,"Smoked Salmon, Soft-Boiled Egg, Rye Crisps & Dill Cucumber","Breakfast & Brunch Bentos",Nordic,425,31,41,15,8,10,7,3,eat_cold
+85,high-protein-cottage-cheese-pancakes-blueberry-walnuts,"High-Protein Cottage Cheese Pancakes, Blueberries & Walnuts","Breakfast & Brunch Bentos",American,620,42,57,25,8,8,12,4,reheat_left_only
+86,huevos-rancheros-baked-eggs-black-beans-avocado-tomato,"Huevos Rancheros Baked Eggs, Black Beans & Avocado Tomato","Breakfast & Brunch Bentos",Mexican-Inspired,550,28,52,26,12,12,20,4,reheat_left_center
+87,cinnamon-protein-french-toast-turkey-bacon-orange,"Cinnamon Protein French Toast Fingers, Turkey Bacon & Orange","Breakfast & Brunch Bentos",American,535,36,59,17,7,10,12,4,reheat_left_center
+88,shakshuka-spiced-egg-bake-zaatar-flatbread-cucumber,"Shakshuka Spiced Egg Bake, Za'atar Flatbread & Cucumber Mint","Breakfast & Brunch Bentos",Middle Eastern,495,25,47,23,7,12,22,4,reheat_left_center
+89,peanut-butter-banana-oat-bake-greek-yogurt-raspberries,"Peanut Butter Banana Oat Bake, Yogurt Swirl & Raspberries","Breakfast & Brunch Bentos",American,620,31,68,25,12,10,24,5,reheat_left_only
+90,savory-miso-tamagoyaki-omelette-onigiri-rice-edamame,"Savory Miso Tamagoyaki Omelette, Onigiri Rice & Edamame","Breakfast & Brunch Bentos",Japanese,540,31,48,25,4,12,15,3,reheat_left_center
+91,crispy-baked-chicken-tenders-sweet-corn-honey-apple,"Crispy Baked Chicken Tenders, Sweet Corn & Honey Apple Wedges","Kids & Family Favorites",American,545,38,56,19,5,12,18,3,reheat_left_center
+92,mini-turkey-cheddar-pinwheels-pretzel-crisps-strawberries,"Mini Turkey & Cheddar Pinwheels, Pretzel Crisps & Strawberries","Kids & Family Favorites",American,540,35,62,17,6,15,0,2,eat_cold
+93,cheesy-broccoli-pasta-shells-roasted-carrots-grapes,"Cheesy Broccoli Pasta Shells, Roasted Carrots & Seedless Grapes","Kids & Family Favorites",American,545,21,70,20,6,10,18,4,reheat_left_center
+94,diy-pizza-flatbread-triangles-mozzarella-cherry-tomatoes,"DIY Pizza Flatbread Triangles, Mozzarella & Cherry Tomatoes","Kids & Family Favorites",Italian-American,530,25,55,23,5,10,6,3,eat_cold
+95,teriyaki-meatball-skewers-buttered-rice-cucumber-stars,"Teriyaki Meatball Skewers, Buttered Rice & Cucumber Stars","Kids & Family Favorites",Japanese-American,515,34,57,17,2,15,18,4,reheat_left_center
+96,crispy-fish-goujons-baked-potato-wedges-sweet-peas,"Crispy Fish Goujons, Baked Potato Wedges & Sweet Peas","Kids & Family Favorites",British-American,555,39,53,21,7,15,20,2,reheat_all
+97,ham-swiss-mini-sliders-bell-pepper-strips-mandarin,"Ham & Swiss Mini Sliders, Crunchy Bell Peppers & Mandarin","Kids & Family Favorites",American,550,33,62,19,4,10,4,3,eat_cold
+98,mild-chicken-quesadilla-wedges-lime-corn-watermelon,"Mild Chicken Quesadilla Wedges, Lime Corn & Watermelon","Kids & Family Favorites",Tex-Mex,565,38,50,24,4,10,10,3,reheat_left_center
+99,honey-soy-glazed-chicken-bites-steamed-rice-pineapple,"Honey-Soy Glazed Chicken Bites, Steamed Rice & Pineapple Chunks","Kids & Family Favorites",Asian-American,525,37,67,12,3,10,14,4,reheat_left_center
+100,sunflower-butter-waffle-sandwiches-cheese-cubes-berries,"Sunflower Butter Waffle Sandwiches, Cheese Cubes & Berries","Kids & Family Favorites",American,640,34,65,27,7,8,4,2,eat_cold
